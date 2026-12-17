@@ -2,7 +2,7 @@
 /*
 Plugin Name: Orbis Twitter
 Plugin URI: http://www.orbiswp.com/
-Description: The Orbis Twitter plugin extends your Orbis environment with Twitter.
+Description: Deprecated: Twitter no longer exists and the Twitter timeline widgets stopped working long ago. This plugin is no longer maintained and can be removed.
 
 Version: 1.0.0
 Requires at least: 3.5

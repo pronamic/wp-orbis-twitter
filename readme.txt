@@ -12,7 +12,7 @@ License URI: http://www.pronamic.eu/copyright/
 
 == Description ==
 
-
+Deprecated: Twitter no longer exists and the Twitter timeline widgets stopped working long ago. This plugin is no longer maintained and can be removed. See README.md.
 
 == Installation ==
 
